@@ -7,8 +7,11 @@ from SOURCE.tools import (
     search_workspace_notes,
 )
 
-HELP_TEXT = """
-Perintah MVP JARVIS:
+ASSISTANT_NAME = "NOVA"
+PROMPT_PREFIX = f"{ASSISTANT_NAME.lower()}> "
+
+HELP_TEXT = f"""
+Perintah MVP {ASSISTANT_NAME}:
   files                 -> daftar file di WORKSPACE
   read <nama_file>      -> baca isi file aman di WORKSPACE
   find <kata_kunci>     -> cari teks di catatan WORKSPACE
@@ -21,11 +24,11 @@ Perintah MVP JARVIS:
 
 def main() -> None:
     init_db()
-    print("JARVIS MVP siap. Ketik 'help' untuk melihat perintah.")
+    print(f"{ASSISTANT_NAME} MVP siap. Ketik 'help' untuk melihat perintah.")
 
     while True:
         try:
-            raw = input("\njarvis> ").strip()
+            raw = input(f"\n{PROMPT_PREFIX}").strip()
         except (EOFError, KeyboardInterrupt):
             print("\nKeluar.")
             break
@@ -71,4 +74,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()  
+    main()
