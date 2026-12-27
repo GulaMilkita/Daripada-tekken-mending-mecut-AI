@@ -1,0 +1,26 @@
+{
+  "active": "kampus",
+  "profiles": {
+    "kampus": {
+      "name": "WONDER",
+      "style": "",
+      "voice_provider": "local",
+      "voice_id": "id_ID-default",
+      "voice_reply": false
+    },
+    "fokus": {
+      "name": "WONDER",
+      "style": "",
+      "voice_provider": "elevenlabs",
+      "voice_id": "",
+      "voice_reply": true
+    },
+    "ngobrol": {
+      "name": "WONDER",
+      "style": "",
+      "voice_provider": "elevenlabs",
+      "voice_id": "",
+      "voice_reply": true
+    }
+  }
+}

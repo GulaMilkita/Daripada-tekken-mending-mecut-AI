@@ -1,0 +1,12 @@
+{
+  "allow_workspace_read": true,
+  "allow_memory_write": true,
+  "allow_alarms": false,
+  "allow_browser_actions": false,
+  "allowed_domains": [],
+  "require_confirmation_for": [
+    "submit_form",
+    "send_message",
+    "delete_file"
+  ]
+}
