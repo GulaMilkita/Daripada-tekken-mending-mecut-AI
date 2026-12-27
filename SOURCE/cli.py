@@ -7,8 +7,8 @@ from SOURCE.tools import (
     search_workspace_notes,
 )
 
-ASSISTANT_NAME = "NOVA"
-PROMPT_PREFIX = f"{ASSISTANT_NAME.lower()}> "
+ASSISTANT_NAME = "WONDER"
+PROMPT_PREFIX = f"{ASSISTANT_NAME}> "
 
 HELP_TEXT = f"""
 Perintah MVP {ASSISTANT_NAME}:
